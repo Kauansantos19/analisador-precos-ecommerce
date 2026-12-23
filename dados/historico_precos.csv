@@ -1,0 +1,73 @@
+data,produto,categoria,preco_atual,preco_de,em_promocao,nota_avaliacao
+2026-08-01,Elden Ring,Jogos,264.47,264.47,False,8.8
+2026-08-08,Elden Ring,Jogos,275.64,275.64,False,8.8
+2026-08-15,Elden Ring,Jogos,271.35,271.35,False,8.8
+2026-08-22,Elden Ring,Jogos,255.29,255.29,False,8.8
+2026-08-29,Elden Ring,Jogos,278.75,278.75,False,8.8
+2026-09-05,Elden Ring,Jogos,191.59,266.09,True,8.8
+2026-09-12,Elden Ring,Jogos,273.71,273.71,False,8.8
+2026-09-19,Elden Ring,Jogos,256.2,256.2,False,8.8
+2026-09-26,Elden Ring,Jogos,264.77,264.77,False,8.8
+2026-10-03,Elden Ring,Jogos,262.66,262.66,False,8.8
+2026-10-10,Elden Ring,Jogos,191.59,266.09,True,8.8
+2026-10-17,Elden Ring,Jogos,269.92,269.92,False,8.8
+2026-08-01,Cyberpunk 2077,Jogos,271.87,271.87,False,8.4
+2026-08-08,Cyberpunk 2077,Jogos,265.96,265.96,False,8.4
+2026-08-15,Cyberpunk 2077,Jogos,274.91,274.91,False,8.4
+2026-08-22,Cyberpunk 2077,Jogos,261.49,261.49,False,8.4
+2026-08-29,Cyberpunk 2077,Jogos,282.37,282.37,False,8.4
+2026-09-05,Cyberpunk 2077,Jogos,277.01,277.01,False,8.4
+2026-09-12,Cyberpunk 2077,Jogos,280.47,280.47,False,8.4
+2026-09-19,Cyberpunk 2077,Jogos,269.44,269.44,False,8.4
+2026-09-26,Cyberpunk 2077,Jogos,369.11,286.28,False,8.4
+2026-10-03,Cyberpunk 2077,Jogos,251.54,369.11,True,8.4
+2026-10-10,Cyberpunk 2077,Jogos,281.03,281.03,False,8.4
+2026-10-17,Cyberpunk 2077,Jogos,265.07,265.07,False,8.4
+2026-08-01,Mouse Gamer X,Periféricos,336.6,336.6,False,8.6
+2026-08-08,Mouse Gamer X,Periféricos,340.49,340.49,False,8.6
+2026-08-15,Mouse Gamer X,Periféricos,359.14,359.14,False,8.6
+2026-08-22,Mouse Gamer X,Periféricos,361.32,361.32,False,8.6
+2026-08-29,Mouse Gamer X,Periféricos,369.18,369.18,False,8.6
+2026-09-05,Mouse Gamer X,Periféricos,346.54,346.54,False,8.6
+2026-09-12,Mouse Gamer X,Periféricos,348.12,348.12,False,8.6
+2026-09-19,Mouse Gamer X,Periféricos,351.61,351.61,False,8.6
+2026-09-26,Mouse Gamer X,Periféricos,476.13,341.73,False,8.6
+2026-10-03,Mouse Gamer X,Periféricos,324.47,476.13,True,8.6
+2026-10-10,Mouse Gamer X,Periféricos,351.83,351.83,False,8.6
+2026-10-17,Mouse Gamer X,Periféricos,343.06,343.06,False,8.6
+2026-08-01,Teclado Mecânico Y,Periféricos,425.14,425.14,False,8.9
+2026-08-08,Teclado Mecânico Y,Periféricos,442.06,442.06,False,8.9
+2026-08-15,Teclado Mecânico Y,Periféricos,436.4,436.4,False,8.9
+2026-08-22,Teclado Mecânico Y,Periféricos,419.8,419.8,False,8.9
+2026-08-29,Teclado Mecânico Y,Periféricos,442.05,442.05,False,8.9
+2026-09-05,Teclado Mecânico Y,Periféricos,440.87,440.87,False,8.9
+2026-09-12,Teclado Mecânico Y,Periféricos,423.02,423.02,False,8.9
+2026-09-19,Teclado Mecânico Y,Periféricos,418.78,418.78,False,8.9
+2026-09-26,Teclado Mecânico Y,Periféricos,435.64,435.64,False,8.9
+2026-10-03,Teclado Mecânico Y,Periféricos,412.42,412.42,False,8.9
+2026-10-10,Teclado Mecânico Y,Periféricos,414.99,414.99,False,8.9
+2026-10-17,Teclado Mecânico Y,Periféricos,406.75,406.75,False,8.9
+2026-08-01,SSD NVMe 1TB,Hardware,478.93,478.93,False,9.1
+2026-08-08,SSD NVMe 1TB,Hardware,480.83,480.83,False,9.1
+2026-08-15,SSD NVMe 1TB,Hardware,484.39,484.39,False,9.1
+2026-08-22,SSD NVMe 1TB,Hardware,469.23,469.23,False,9.1
+2026-08-29,SSD NVMe 1TB,Hardware,474.4,474.4,False,9.1
+2026-09-05,SSD NVMe 1TB,Hardware,339.24,471.16,True,9.1
+2026-09-12,SSD NVMe 1TB,Hardware,453.0,453.0,False,9.1
+2026-09-19,SSD NVMe 1TB,Hardware,479.1,479.1,False,9.1
+2026-09-26,SSD NVMe 1TB,Hardware,469.8,469.8,False,9.1
+2026-10-03,SSD NVMe 1TB,Hardware,474.24,474.24,False,9.1
+2026-10-10,SSD NVMe 1TB,Hardware,339.24,471.16,True,9.1
+2026-10-17,SSD NVMe 1TB,Hardware,477.51,477.51,False,9.1
+2026-08-01,Headset Wireless Z,Áudio,387.1,387.1,False,8.1
+2026-08-08,Headset Wireless Z,Áudio,377.28,377.28,False,8.1
+2026-08-15,Headset Wireless Z,Áudio,366.77,366.77,False,8.1
+2026-08-22,Headset Wireless Z,Áudio,382.39,382.39,False,8.1
+2026-08-29,Headset Wireless Z,Áudio,373.84,373.84,False,8.1
+2026-09-05,Headset Wireless Z,Áudio,381.3,381.3,False,8.1
+2026-09-12,Headset Wireless Z,Áudio,398.42,398.42,False,8.1
+2026-09-19,Headset Wireless Z,Áudio,374.59,374.59,False,8.1
+2026-09-26,Headset Wireless Z,Áudio,367.83,367.83,False,8.1
+2026-10-03,Headset Wireless Z,Áudio,376.41,376.41,False,8.1
+2026-10-10,Headset Wireless Z,Áudio,376.88,376.88,False,8.1
+2026-10-17,Headset Wireless Z,Áudio,391.06,391.06,False,8.1
